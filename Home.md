@@ -1,0 +1,1 @@
+Welcome to the s2s-proxy wiki! This is a wiki for developers working on the proxy, not the Temporal documentation on how to use it to migrate. That information can be found [Temporal's website at https://docs.temporal.io/production-deployments/migration](https://docs.temporal.io/production-deployments/migration)
